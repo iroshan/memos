@@ -1,3 +1,4 @@
+- [Starlink Residential Satellite Internet 100 Mbps £36/Month in Certain Areas (Cancel Anytime)](https://www.hotukdeals.com/deals/starlink-residential-satellite-internet-100-mbps-ps36month-in-certain-areas-5019491)
 - [Handy](https://handy.computer/)
 - [Become a member of the PCWHS](https://www.pcwhs.co.uk/join/)
 - [SCA Vault. 21 hours of SCA teaching for £55](https://scavault.com/)
